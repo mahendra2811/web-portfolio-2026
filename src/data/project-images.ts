@@ -38,15 +38,14 @@ export const projectImages: Record<string, ProjectImageSet> = {
   },
   gaadipulse: {
     logo: "/projects/gaadipulse/icon.png",
-    thumbnail: "/projects/gaadipulse/hero.webp",
-    banner: "/projects/gaadipulse/hero.webp",
+    thumbnail: "/projects/gaadipulse/hero-editorial.webp",
+    banner: "/projects/gaadipulse/hero-editorial.webp",
     gallery: [
-      "/projects/gaadipulse/auth.jpg",
-      "/projects/gaadipulse/garage.jpg",
-      "/projects/gaadipulse/fuel.jpg",
-      "/projects/gaadipulse/expenses.jpg",
-      "/projects/gaadipulse/collaboration.jpg",
-      "/projects/gaadipulse/reports.webp",
+      "/projects/gaadipulse/screenshot/Screenshot_1795781638.png",
+      "/projects/gaadipulse/screenshot/Screenshot_1795781661.png",
+      "/projects/gaadipulse/screenshot/Screenshot_1795783410.png",
+      "/projects/gaadipulse/screenshot/Screenshot_1795783129.png",
+      "/projects/gaadipulse/insights-editorial.webp",
     ],
   },
   "construction-saathi": {
