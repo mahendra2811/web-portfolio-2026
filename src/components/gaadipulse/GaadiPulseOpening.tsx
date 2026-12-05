@@ -93,13 +93,15 @@ export function GaadiPulseOpening() {
                 sizes="(max-width: 800px) 95vw, 620px"
               />
             </div>
-            <div className="gp-device">
+            <div className="gp-hero-phone">
               <Image
+                className="gp-hero-screenshot"
                 src={`${media}/screenshot/Screenshot_1795781638.png`}
                 alt="GaadiPulse Home screen showing a demo vehicle and quick entry actions"
-                fill
+                width={1080}
+                height={2424}
                 priority
-                sizes="(max-width: 800px) 80vw, 420px"
+                sizes="(max-width: 800px) 70vw, 320px"
               />
             </div>
             <div className="gp-float-card gp-float-top">

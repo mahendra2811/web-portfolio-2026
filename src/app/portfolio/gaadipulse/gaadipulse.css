@@ -213,23 +213,95 @@
   transform: rotate(43deg);
 }
 .gp-device {
-  width: 235px;
-  height: 445px;
+  width: 242px;
+  height: 490px;
   position: relative;
-  border: 6px solid #252b27;
-  border-radius: 35px;
-  overflow: hidden;
-  background: #101412;
-  box-shadow:
-    0 35px 80px #000a,
-    0 0 0 1px #ffffff16;
+  padding: 8px;
+  border: 1px solid #7e8981;
+  border-radius: 42px;
+  background: linear-gradient(135deg, #46504a, #101411 22%, #202722 78%, #68736a);
+  box-shadow: 0 42px 90px #0009, 0 12px 28px #0006, inset 0 0 0 2px #d7e0d522;
   transform: rotate(3deg);
   z-index: 1;
 }
-.gp-device img {
+.gp-hero-phone {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  padding: 7px;
+  border: 1px solid #8d998f;
+  border-radius: 41px;
+  background: linear-gradient(145deg, #69756c, #202722 24%, #111612 76%, #69756c);
+  transform: rotate(3deg);
+  box-shadow: 0 36px 75px #0009, 0 10px 25px #0005, inset 0 0 0 2px #ffffff1a;
+}
+.gp-hero-screenshot {
+  display: block;
+  width: auto;
+  height: min(476px, 68vh);
+  max-width: min(68vw, 271px);
   object-fit: contain;
-  object-position: center;
+  border-radius: 34px;
+  box-shadow: 0 0 0 1px #0008;
+}
+.gp-device-screen {
+  position: absolute;
+  inset: 8px;
+  overflow: hidden;
+  border-radius: 34px;
   background: #101412;
+  box-shadow: inset 0 0 0 1px #ffffff22;
+}
+.gp-device-screen img {
+  object-fit: cover;
+  object-position: center;
+}
+.gp-device-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, #ffffff12, transparent 22%, transparent 76%, #00000010);
+}
+.gp-device-camera {
+  position: absolute;
+  z-index: 2;
+  top: 13px;
+  left: 50%;
+  width: 42px;
+  height: 12px;
+  border-radius: 10px;
+  transform: translateX(-50%);
+  background: #080b09;
+  box-shadow: inset 0 1px 2px #000, 0 1px 0 #ffffff24;
+}
+.gp-device-camera::after {
+  content: "";
+  position: absolute;
+  right: 7px;
+  top: 3px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #476b6b, #101b1b 65%);
+}
+.gp-device-button {
+  position: absolute;
+  z-index: -1;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #111713, #78827a, #1c221e);
+}
+.gp-device-button-power {
+  right: -4px;
+  top: 118px;
+  height: 62px;
+}
+.gp-device-button-volume {
+  left: -4px;
+  top: 104px;
+  height: 83px;
 }
 .gp-nav-actions {
   display: flex;
@@ -297,11 +369,8 @@
   color: #172018;
 }
 [data-theme="light"] .gp-page .gp-device {
-  background: #fff;
-  border-color: #cbd4c9;
-}
-[data-theme="light"] .gp-page .gp-device img {
-  background: #fff;
+  background: linear-gradient(135deg, #e0e7df, #707a72 24%, #303832 78%, #bac4ba);
+  border-color: #99a59b;
 }
 [data-theme="light"] .gp-page .gp-shot:after {
   background: linear-gradient(transparent, #0009);
