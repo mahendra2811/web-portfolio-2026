@@ -19,10 +19,9 @@ export function TableOfContents() {
       text: el.textContent || "",
       level: el.tagName === "H2" ? 2 : 3,
     }));
-    setHeadings(items);
-
     const observer = new IntersectionObserver(
       (entries) => {
+        setHeadings(items);
         entries.forEach((entry) => {
           if (entry.isIntersecting) setActiveId(entry.target.id);
         });

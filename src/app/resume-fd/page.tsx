@@ -19,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function ResumeFrontendPage() {
-  return <ResumeView resume={resume} routeSlug="resume-fd" />;
+  return <ResumeView resume={resume} />;
 }

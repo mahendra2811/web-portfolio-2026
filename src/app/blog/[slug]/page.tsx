@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowLeft, faCalendarDays, faClock, faUser } from "@fortawesome/free-solid-svg-icons";
+import { faArrowLeft, faClock, faUser } from "@fortawesome/free-solid-svg-icons";
 import { getPostBySlug, getAllPosts } from "@/lib/sanity/queries";
 import { placeholderPosts } from "@/data/blog-placeholder";
 import { personalInfo } from "@/data/personal";
@@ -12,7 +12,6 @@ import { PageWrapper } from "@/components/layout/PageWrapper";
 import { Badge } from "@/components/ui/Badge";
 import { BlogAnalytics } from "@/components/analytics/BlogAnalytics";
 import { BlogJsonLd } from "@/components/seo/BlogJsonLd";
-import { formatDate } from "@/lib/utils";
 import type { BlogPost } from "@/types";
 
 interface Props {
@@ -67,7 +66,10 @@ async function getPost(slug: string): Promise<BlogPost | null> {
   return placeholder || null;
 }
 
-async function getRelatedPosts(currentSlug: string, categories: { title: string }[]): Promise<BlogPost[]> {
+async function getRelatedPosts(
+  currentSlug: string,
+  categories: { title: string }[],
+): Promise<BlogPost[]> {
   const allPosts = await getAllPosts();
   if (allPosts.length === 0) return [];
 
@@ -122,7 +124,11 @@ export default async function BlogPostPage({ params }: Props) {
 
       {/* Breadcrumb Navigation */}
       <nav aria-label="Breadcrumb" className="mb-6 text-sm text-[var(--text-secondary)]">
-        <ol className="flex items-center gap-1.5" itemScope itemType="https://schema.org/BreadcrumbList">
+        <ol
+          className="flex items-center gap-1.5"
+          itemScope
+          itemType="https://schema.org/BreadcrumbList"
+        >
           <li itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem">
             <Link href="/" className="transition-colors hover:text-white" itemProp="item">
               <span itemProp="name">Home</span>
@@ -217,7 +223,9 @@ export default async function BlogPostPage({ params }: Props) {
                   className="glass-card block rounded-xl p-4 transition-colors hover:border-white/10"
                 >
                   <h3 className="mb-2 line-clamp-2 font-semibold">{related.title}</h3>
-                  <p className="line-clamp-2 text-sm text-[var(--text-secondary)]">{related.excerpt}</p>
+                  <p className="line-clamp-2 text-sm text-[var(--text-secondary)]">
+                    {related.excerpt}
+                  </p>
                   {/* HIDDEN: published date
                   <time
                     dateTime={related.publishedAt}

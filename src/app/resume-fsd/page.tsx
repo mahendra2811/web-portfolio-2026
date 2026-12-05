@@ -19,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function ResumeFullStackPage() {
-  return <ResumeView resume={resume} routeSlug="resume-fsd" />;
+  return <ResumeView resume={resume} />;
 }

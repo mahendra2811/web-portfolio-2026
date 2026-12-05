@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Badge } from "@/components/ui/Badge";
-import { formatDate } from "@/lib/utils";
 import type { BlogPost } from "@/types";
 
 function highlight(text: string, query?: string): React.ReactNode {
@@ -11,7 +10,9 @@ function highlight(text: string, query?: string): React.ReactNode {
   return (
     <>
       {text.slice(0, idx)}
-      <mark className="rounded bg-primary-500/20 px-0.5 text-inherit">{text.slice(idx, idx + query.length)}</mark>
+      <mark className="bg-primary-500/20 rounded px-0.5 text-inherit">
+        {text.slice(idx, idx + query.length)}
+      </mark>
       {text.slice(idx + query.length)}
     </>
   );
@@ -48,7 +49,7 @@ export function PostCardCompact({ post, searchQuery }: PostCardCompactProps) {
 
         {/* Content */}
         <div className="min-w-0 flex-1">
-          <h3 className="mb-1 line-clamp-2 text-sm font-semibold leading-tight" itemProp="headline">
+          <h3 className="mb-1 line-clamp-2 text-sm leading-tight font-semibold" itemProp="headline">
             {highlight(post.title, searchQuery)}
           </h3>
           <div className="flex items-center gap-2 text-xs text-[var(--text-secondary)]">
@@ -63,7 +64,11 @@ export function PostCardCompact({ post, searchQuery }: PostCardCompactProps) {
           {post.categories.length > 0 && (
             <div className="mt-1.5 flex gap-1">
               {post.categories.slice(0, 2).map((cat) => (
-                <Badge key={cat.slug.current} variant="primary" className="!px-1.5 !py-0 !text-[10px]">
+                <Badge
+                  key={cat.slug.current}
+                  variant="primary"
+                  className="!px-1.5 !py-0 !text-[10px]"
+                >
                   {cat.title}
                 </Badge>
               ))}

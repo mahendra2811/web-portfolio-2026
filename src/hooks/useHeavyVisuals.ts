@@ -36,78 +36,79 @@ export function useHeavyVisuals(options: UseHeavyVisualsOptions = {}): HeavyVisu
   const [state, setState] = useState<HeavyVisualsState>("idle");
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setState("unsupported");
-      return;
-    }
-
-    // Phones skip the 3D scene entirely (CSS gradient fallback instead) — the
-    // Three.js bundle is ~360KB gzipped and not worth it on small screens.
-    if (window.matchMedia("(max-width: 767px)").matches) {
-      setState("unsupported");
-      return;
-    }
-
-    const nav = navigator as NavExt;
-
-    if (nav.connection?.saveData) {
-      setState("unsupported");
-      return;
-    }
-    if (nav.deviceMemory != null && nav.deviceMemory < 2) {
-      setState("unsupported");
-      return;
-    }
-    const eff = nav.connection?.effectiveType;
-    if (eff === "slow-2g" || eff === "2g" || eff === "3g") {
-      setState("unsupported");
-      return;
-    }
-
-    try {
-      const probe = document.createElement("canvas");
-      const gl = probe.getContext("webgl2") || probe.getContext("webgl");
-      if (!gl) {
-        setState("unsupported");
-        return;
-      }
-    } catch {
-      setState("unsupported");
-      return;
-    }
-
-    setState("loading");
-
     let cancelled = false;
     let timeoutId: ReturnType<typeof setTimeout> | undefined;
     let idleId: number | undefined;
+    let onLoaded: (() => void) | undefined;
     const win = window as WinExt;
 
-    const flipReady = () => {
+    const checkCapabilities = () => {
       if (cancelled) return;
-      timeoutId = setTimeout(() => {
-        if (!cancelled) setState("ready");
-      }, delay);
-    };
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        setState("unsupported");
+        return;
+      }
 
-    const onLoaded = () => {
-      if (cancelled) return;
-      if (win.requestIdleCallback) {
-        idleId = win.requestIdleCallback(flipReady, { timeout: 2000 });
+      // Phones skip the 3D scene entirely (CSS gradient fallback instead).
+      if (window.matchMedia("(max-width: 767px)").matches) {
+        setState("unsupported");
+        return;
+      }
+
+      const nav = navigator as NavExt;
+      if (nav.connection?.saveData || (nav.deviceMemory != null && nav.deviceMemory < 2)) {
+        setState("unsupported");
+        return;
+      }
+      const eff = nav.connection?.effectiveType;
+      if (eff === "slow-2g" || eff === "2g" || eff === "3g") {
+        setState("unsupported");
+        return;
+      }
+
+      try {
+        const probe = document.createElement("canvas");
+        const gl = probe.getContext("webgl2") || probe.getContext("webgl");
+        if (!gl) {
+          setState("unsupported");
+          return;
+        }
+      } catch {
+        setState("unsupported");
+        return;
+      }
+
+      setState("loading");
+
+      const flipReady = () => {
+        if (cancelled) return;
+        timeoutId = setTimeout(() => {
+          if (!cancelled) setState("ready");
+        }, delay);
+      };
+
+      onLoaded = () => {
+        if (cancelled) return;
+        if (win.requestIdleCallback) {
+          idleId = win.requestIdleCallback(flipReady, { timeout: 2000 });
+        } else {
+          timeoutId = setTimeout(flipReady, 500);
+        }
+      };
+
+      if (document.readyState === "complete") {
+        onLoaded();
       } else {
-        timeoutId = setTimeout(flipReady, 500);
+        window.addEventListener("load", onLoaded, { once: true });
       }
     };
 
-    if (document.readyState === "complete") {
-      onLoaded();
-    } else {
-      window.addEventListener("load", onLoaded, { once: true });
-    }
+    const capabilityFrameId = requestAnimationFrame(checkCapabilities);
 
     return () => {
       cancelled = true;
-      window.removeEventListener("load", onLoaded);
+      if (capabilityFrameId !== undefined) cancelAnimationFrame(capabilityFrameId);
+      if (onLoaded) window.removeEventListener("load", onLoaded);
       if (timeoutId) clearTimeout(timeoutId);
       if (idleId != null) win.cancelIdleCallback?.(idleId);
     };

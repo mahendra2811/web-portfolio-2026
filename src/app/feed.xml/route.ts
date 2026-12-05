@@ -15,7 +15,7 @@ export async function GET() {
       <description><![CDATA[${post.excerpt}]]></description>
       <pubDate>${new Date(post.publishedAt).toUTCString()}</pubDate>
       ${post.categories.map((c) => `<category>${c.title}</category>`).join("\n      ")}
-    </item>`
+    </item>`,
     )
     .join("");
 

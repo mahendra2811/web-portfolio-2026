@@ -207,7 +207,7 @@ export const timeline: TimelineEntry[] = [
     type: "education",
     background: "education",
   },
-  
+
   {
     year: "2024",
     title: "First Three.js / R3F scene shipped",

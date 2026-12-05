@@ -12,7 +12,6 @@ import {
   faAws,
   faFigma,
   faNpm,
-  faNode,
   faPython,
 } from "@fortawesome/free-brands-svg-icons";
 import {
@@ -25,13 +24,9 @@ import {
   faGlobe,
   faRocket,
   faCube,
-  faCodeBranch,
-  faTerminal,
-  faFlask,
   faFire,
   faDiagramProject,
   faWandMagicSparkles,
-  faGamepad,
   faMobileScreenButton,
   faCloud,
   faGears,

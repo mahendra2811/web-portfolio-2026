@@ -4,11 +4,7 @@ import { useState, useRef } from "react";
 import Image from "next/image";
 import HCaptcha from "@hcaptcha/react-hcaptcha";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faEnvelope,
-  faLocationDot,
-  faPaperPlane,
-} from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faLocationDot, faPaperPlane } from "@fortawesome/free-solid-svg-icons";
 import { faGithub, faLinkedinIn } from "@fortawesome/free-brands-svg-icons";
 import type { IconDefinition } from "@fortawesome/fontawesome-svg-core";
 import { personalInfo } from "@/data/personal";
@@ -148,16 +144,29 @@ export default function ContactPage() {
         let userMsg: string;
 
         if (serverMsg.toLowerCase().includes("spam")) {
-          userMsg = "Your message was flagged by our security filter. Please rephrase and try again, or email me directly.";
-        } else if (serverMsg.toLowerCase().includes("captcha") || serverMsg.toLowerCase().includes("hcaptcha")) {
+          userMsg =
+            "Your message was flagged by our security filter. Please rephrase and try again, or email me directly.";
+        } else if (
+          serverMsg.toLowerCase().includes("captcha") ||
+          serverMsg.toLowerCase().includes("hcaptcha")
+        ) {
           userMsg = "Captcha verification failed. Please complete the captcha and try again.";
           setCaptchaToken("");
           captchaRef.current?.resetCaptcha();
-        } else if (serverMsg.toLowerCase().includes("rate") || serverMsg.toLowerCase().includes("limit")) {
+        } else if (
+          serverMsg.toLowerCase().includes("rate") ||
+          serverMsg.toLowerCase().includes("limit")
+        ) {
           userMsg = "Too many submissions. Please wait a few minutes and try again.";
-        } else if (serverMsg.toLowerCase().includes("invalid") && serverMsg.toLowerCase().includes("email")) {
+        } else if (
+          serverMsg.toLowerCase().includes("invalid") &&
+          serverMsg.toLowerCase().includes("email")
+        ) {
           userMsg = "The email address appears to be invalid. Please check and try again.";
-        } else if (serverMsg.toLowerCase().includes("access_key") || serverMsg.toLowerCase().includes("not allowed")) {
+        } else if (
+          serverMsg.toLowerCase().includes("access_key") ||
+          serverMsg.toLowerCase().includes("not allowed")
+        ) {
           userMsg = `Form service is temporarily unavailable. Please email me at ${personalInfo.email}`;
         } else {
           userMsg = "Unable to send your message right now. Please try again or email me directly.";

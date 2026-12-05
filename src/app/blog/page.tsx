@@ -26,9 +26,7 @@ export default async function BlogPage() {
 
   // Extract unique categories from all posts
   const categories = Array.from(
-    new Map(
-      allPosts.flatMap((p) => p.categories).map((c) => [c.slug.current, c]),
-    ).values(),
+    new Map(allPosts.flatMap((p) => p.categories).map((c) => [c.slug.current, c])).values(),
   );
 
   return (

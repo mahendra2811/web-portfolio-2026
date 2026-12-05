@@ -7,10 +7,9 @@ const NoiseOverlay = dynamic(
   () => import("./NoiseOverlay").then((m) => ({ default: m.NoiseOverlay })),
   { ssr: false },
 );
-const CursorGlow = dynamic(
-  () => import("./CursorGlow").then((m) => ({ default: m.CursorGlow })),
-  { ssr: false },
-);
+const CursorGlow = dynamic(() => import("./CursorGlow").then((m) => ({ default: m.CursorGlow })), {
+  ssr: false,
+});
 const DynamicCursor = dynamic(
   () => import("@/components/ui/DynamicCursor").then((m) => ({ default: m.DynamicCursor })),
   { ssr: false },

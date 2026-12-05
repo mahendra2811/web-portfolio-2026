@@ -44,9 +44,7 @@ export default async function CategoryPage({ params }: Props) {
 
   // All categories (for filter chips)
   const allCategories = Array.from(
-    new Map(
-      allPosts.flatMap((p) => p.categories).map((c) => [c.slug.current, c]),
-    ).values(),
+    new Map(allPosts.flatMap((p) => p.categories).map((c) => [c.slug.current, c])).values(),
   );
 
   return (
@@ -58,11 +56,15 @@ export default async function CategoryPage({ params }: Props) {
       <nav aria-label="Breadcrumb" className="mb-6 text-sm text-[var(--text-secondary)]">
         <ol className="flex items-center gap-1.5">
           <li>
-            <Link href="/" className="transition-colors hover:text-white">Home</Link>
+            <Link href="/" className="transition-colors hover:text-white">
+              Home
+            </Link>
           </li>
           <span>/</span>
           <li>
-            <Link href="/blog" className="transition-colors hover:text-white">Blog</Link>
+            <Link href="/blog" className="transition-colors hover:text-white">
+              Blog
+            </Link>
           </li>
           <span>/</span>
           <li className="text-white">{categoryName}</li>

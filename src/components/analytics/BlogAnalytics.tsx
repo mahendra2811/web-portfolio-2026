@@ -12,14 +12,21 @@ interface BlogAnalyticsProps {
   publishedAt: string;
 }
 
-export function BlogAnalytics({ title, slug, categories, readingTime, publishedAt }: BlogAnalyticsProps) {
-  const startTime = useRef<number>(Date.now());
+export function BlogAnalytics({
+  title,
+  slug,
+  categories,
+  readingTime,
+  publishedAt,
+}: BlogAnalyticsProps) {
+  const startTime = useRef<number | null>(null);
   const maxScrollDepth = useRef<number>(0);
   const firedMilestones = useRef<Set<number>>(new Set());
   const hasTrackedView = useRef(false);
 
   useEffect(() => {
     if (!GA_ID || typeof window.gtag !== "function") return;
+    startTime.current = Date.now();
 
     // Track blog post view (once)
     if (!hasTrackedView.current) {
@@ -67,6 +74,7 @@ export function BlogAnalytics({ title, slug, categories, readingTime, publishedA
     }
 
     function sendTimeSpent() {
+      if (startTime.current === null) return;
       const timeSpent = Math.round((Date.now() - startTime.current) / 1000);
       if (timeSpent < 2) return; // Skip accidental visits
 

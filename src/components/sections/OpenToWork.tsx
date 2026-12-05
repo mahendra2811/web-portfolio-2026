@@ -1,16 +1,13 @@
 import Link from "next/link";
 import {
   Briefcase,
-  Clock,
   MapPin,
-  Laptop,
   GraduationCap,
   CalendarClock,
   Download,
   FileText,
   Mail,
   Phone,
-  ArrowRight,
   type LucideIcon,
 } from "lucide-react";
 import { ScrollReveal } from "@/components/motion/ScrollReveal";

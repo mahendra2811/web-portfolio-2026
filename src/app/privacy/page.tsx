@@ -11,8 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE}/privacy` },
   openGraph: {
     title: "Privacy Policies — Mahendra Singh Puniya",
-    description:
-      "Privacy policies for apps and websites by Mahendra Singh Puniya.",
+    description: "Privacy policies for apps and websites by Mahendra Singh Puniya.",
     url: `${SITE}/privacy`,
     type: "website",
   },
@@ -29,7 +28,8 @@ export default function PrivacyIndexPage() {
           </p>
           <h1 className="mb-4 text-4xl font-bold tracking-tight">Privacy Policies</h1>
           <p className="text-lg text-neutral-600 dark:text-neutral-300">
-            Find privacy information for each listed app and website. Data practices differ by product; select a policy to see its details.
+            Find privacy information for each listed app and website. Data practices differ by
+            product; select a policy to see its details.
           </p>
         </header>
 

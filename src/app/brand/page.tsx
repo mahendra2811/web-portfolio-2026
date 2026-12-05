@@ -26,7 +26,13 @@ function AssetCard({ label, src, alt, dark = true, aspect = "aspect-[4/3]" }: As
       <div
         className={`relative flex ${aspect} items-center justify-center p-8 ${dark ? "bg-[#080B10]" : "bg-white"}`}
       >
-        <Image src={src} alt={alt} fill className="object-contain p-4" sizes="(max-width: 768px) 100vw, 33vw" />
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          className="object-contain p-4"
+          sizes="(max-width: 768px) 100vw, 33vw"
+        />
       </div>
       <p className="border-t border-white/5 px-4 py-3 text-sm font-medium text-white/70">{label}</p>
     </div>
@@ -34,7 +40,11 @@ function AssetCard({ label, src, alt, dark = true, aspect = "aspect-[4/3]" }: As
 }
 
 const ASSETS: AssetCardProps[] = [
-  { label: "Primary Logo", src: "/brand/logo-primary.png", alt: "Primary lockup — icon and full wordmark" },
+  {
+    label: "Primary Logo",
+    src: "/brand/logo-primary.png",
+    alt: "Primary lockup — icon and full wordmark",
+  },
   { label: "Navbar Icon", src: "/brand/logo-navbar.png", alt: "Navbar monogram icon" },
   { label: "App Icon / PWA Icon", src: "/brand/icon-512.png", alt: "App icon tile, 512×512" },
   { label: "Favicon (512×512)", src: "/brand/favicon-512.png", alt: "Favicon source tile" },
@@ -44,7 +54,11 @@ const ASSETS: AssetCardProps[] = [
     alt: "Open Graph share card",
     aspect: "aspect-[1200/630]",
   },
-  { label: "Square Link Preview", src: "/brand/link-preview-square.jpg", alt: "Square social link preview" },
+  {
+    label: "Square Link Preview",
+    src: "/brand/link-preview-square.jpg",
+    alt: "Square social link preview",
+  },
   {
     label: "Loader Storyboard (reference only)",
     src: "/brand/loader-storyboard.webp",
@@ -71,8 +85,8 @@ export default function BrandPage() {
           Brand Assets
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-[var(--text-secondary)]">
-          The complete MP monogram system — logo lockups, favicons, app icons, and social
-          preview cards used across pooniya.com.
+          The complete MP monogram system — logo lockups, favicons, app icons, and social preview
+          cards used across pooniya.com.
         </p>
       </Section>
 

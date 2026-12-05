@@ -4,17 +4,12 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faArrowRight,
-  faCalendarDays,
-  faClock,
-} from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight, faClock } from "@fortawesome/free-solid-svg-icons";
 import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { TextReveal } from "@/components/motion/TextReveal";
 import { ScrollReveal } from "@/components/motion/ScrollReveal";
 import { GlowOrb } from "@/components/vfx/GlowOrb";
-import { formatDate } from "@/lib/utils";
 import type { BlogPost } from "@/types";
 
 interface FeaturedBlogProps {
@@ -26,16 +21,11 @@ export function FeaturedBlog({ posts }: FeaturedBlogProps) {
 
   return (
     <section className="py-section-sm lg:py-section relative overflow-hidden">
-      <GlowOrb
-        color="rgba(139, 92, 246, 0.1)"
-        size={450}
-        className="-top-32 -left-32"
-        delay={3}
-      />
+      <GlowOrb color="rgba(139, 92, 246, 0.1)" size={450} className="-top-32 -left-32" delay={3} />
       <GlowOrb
         color="rgba(6, 182, 212, 0.08)"
         size={350}
-        className="bottom-20 -right-32"
+        className="-right-32 bottom-20"
         delay={6}
       />
 
@@ -54,8 +44,8 @@ export function FeaturedBlog({ posts }: FeaturedBlogProps) {
           />
           <ScrollReveal delay={0.2}>
             <p className="mx-auto mt-3 max-w-2xl text-[var(--text-secondary)]">
-              In-depth articles on AI, modern development, and the tools shaping
-              the future of software engineering
+              In-depth articles on AI, modern development, and the tools shaping the future of
+              software engineering
             </p>
           </ScrollReveal>
         </div>

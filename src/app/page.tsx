@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { OpenToWork } from "@/components/sections/OpenToWork";
-import { StatsSection } from "@/components/sections/StatsSection";
 import { FeaturedProjects } from "@/components/sections/FeaturedProjects";
 import { PlayStoreApps } from "@/components/sections/PlayStoreApps";
 import { FeaturedBlog } from "@/components/sections/FeaturedBlog";

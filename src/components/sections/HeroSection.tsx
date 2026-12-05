@@ -2,8 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
-import { ArrowDown, Mail, Phone, Download } from "lucide-react";
-import Link from "next/link";
+import { ArrowDown, Mail, Phone } from "lucide-react";
 import { personalInfo, jobSearch } from "@/data/personal";
 import { GithubIcon, LinkedinIcon, LeetCodeIcon } from "@/components/ui/Icons";
 import { useHeavyVisuals } from "@/hooks/useHeavyVisuals";

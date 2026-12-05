@@ -19,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function ResumePdfPage() {
-  return <ResumeView resume={resume} routeSlug="resume-pdf" />;
+  return <ResumeView resume={resume} />;
 }

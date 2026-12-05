@@ -16,7 +16,7 @@ module.exports = {
   robotsTxtOptions: {
     policies: [{ userAgent: "*", allow: "/", disallow: ["/admin", "/api", "/studio"] }],
   },
-  additionalPaths: async (config) => {
+  additionalPaths: async () => {
     // Fetch all blog slugs from Sanity at build time
     const paths = [];
     try {

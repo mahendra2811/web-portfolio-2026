@@ -1,10 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faCalendarDays, faClock } from "@fortawesome/free-solid-svg-icons";
+import { faClock } from "@fortawesome/free-solid-svg-icons";
 import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
-import { formatDate } from "@/lib/utils";
 import type { BlogPost } from "@/types";
 
 function highlight(text: string, query?: string): React.ReactNode {
@@ -14,7 +13,9 @@ function highlight(text: string, query?: string): React.ReactNode {
   return (
     <>
       {text.slice(0, idx)}
-      <mark className="rounded bg-primary-500/20 px-0.5 text-inherit">{text.slice(idx, idx + query.length)}</mark>
+      <mark className="bg-primary-500/20 rounded px-0.5 text-inherit">
+        {text.slice(idx, idx + query.length)}
+      </mark>
       {text.slice(idx + query.length)}
     </>
   );
@@ -67,7 +68,10 @@ export function PostCard({ post, searchQuery }: PostCardProps) {
           >
             {highlight(post.title, searchQuery)}
           </h3>
-          <p className="mb-4 line-clamp-2 text-sm text-[var(--text-secondary)]" itemProp="description">
+          <p
+            className="mb-4 line-clamp-2 text-sm text-[var(--text-secondary)]"
+            itemProp="description"
+          >
             {highlight(post.excerpt, searchQuery)}
           </p>
 
@@ -83,7 +87,11 @@ export function PostCard({ post, searchQuery }: PostCardProps) {
             </time>
             */}
             <span className="flex items-center gap-1">
-              <FontAwesomeIcon icon={faClock} className="h-3.5 w-3.5" style={{ color: "#06B6D4" }} />
+              <FontAwesomeIcon
+                icon={faClock}
+                className="h-3.5 w-3.5"
+                style={{ color: "#06B6D4" }}
+              />
               {post.readingTime} min read
             </span>
           </div>

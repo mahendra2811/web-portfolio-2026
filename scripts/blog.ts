@@ -14,7 +14,7 @@
 
 import { createClient } from "@sanity/client";
 import { readFileSync, readdirSync, existsSync, writeFileSync, readFileSync as readF } from "fs";
-import { join, resolve, basename } from "path";
+import { join, basename } from "path";
 import { randomUUID } from "crypto";
 import { markdownToPortableText } from "../src/lib/sanity/markdown-to-portable-text";
 

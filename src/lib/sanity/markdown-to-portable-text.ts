@@ -95,8 +95,7 @@ function parseInlineMarks(text: string): { spans: Span[]; markDefs: MarkDef[] } 
   const spans: Span[] = [];
   const markDefs: MarkDef[] = [];
 
-  const regex =
-    /(\*\*(.+?)\*\*)|(\*(.+?)\*)|(`(.+?)`)|(\[([^\]]+)\]\(([^)]+)\))/g;
+  const regex = /(\*\*(.+?)\*\*)|(\*(.+?)\*)|(`(.+?)`)|(\[([^\]]+)\]\(([^)]+)\))/g;
   let last = 0;
   let m: RegExpExecArray | null;
 
@@ -131,7 +130,12 @@ function parseInlineMarks(text: string): { spans: Span[]; markDefs: MarkDef[] } 
   return { spans, markDefs };
 }
 
-function makeBlock(style: string, text: string, listItem?: "bullet" | "number", level?: number): Block {
+function makeBlock(
+  style: string,
+  text: string,
+  listItem?: "bullet" | "number",
+  level?: number,
+): Block {
   const { spans, markDefs } = parseInlineMarks(text);
   const block: Block = { _type: "block", _key: key(), style, markDefs, children: spans };
   if (listItem) block.listItem = listItem;
@@ -168,8 +172,6 @@ function parseAlignments(separatorLine: string): ("left" | "center" | "right")[]
 }
 
 // ── Callout helpers ─────────────────────────────────────────────
-
-const CALLOUT_TYPES = ["tip", "warning", "note", "info", "important", "caution"];
 
 function isCalloutStart(line: string): string | null {
   const match = line.match(/^>\s*\[!(TIP|WARNING|NOTE|INFO|IMPORTANT|CAUTION)\]\s*$/i);
@@ -221,7 +223,8 @@ export function markdownToPortableText(markdown: string): PortableTextBlock[] {
         const sepIdx = tableLines.findIndex((l) => isSeparatorRow(l));
         if (sepIdx >= 0) {
           const headerRows = tableLines.slice(0, sepIdx);
-          const headers = headerRows.length > 0 ? parseTableRow(headerRows[headerRows.length - 1]) : [];
+          const headers =
+            headerRows.length > 0 ? parseTableRow(headerRows[headerRows.length - 1]) : [];
           const alignments = parseAlignments(tableLines[sepIdx]);
           const bodyRows = tableLines.slice(sepIdx + 1).map((l) => parseTableRow(l));
 

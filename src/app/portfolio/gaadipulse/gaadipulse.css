@@ -220,7 +220,10 @@
   border: 1px solid #7e8981;
   border-radius: 42px;
   background: linear-gradient(135deg, #46504a, #101411 22%, #202722 78%, #68736a);
-  box-shadow: 0 42px 90px #0009, 0 12px 28px #0006, inset 0 0 0 2px #d7e0d522;
+  box-shadow:
+    0 42px 90px #0009,
+    0 12px 28px #0006,
+    inset 0 0 0 2px #d7e0d522;
   transform: rotate(3deg);
   z-index: 1;
 }
@@ -234,7 +237,10 @@
   border-radius: 41px;
   background: linear-gradient(145deg, #69756c, #202722 24%, #111612 76%, #69756c);
   transform: rotate(3deg);
-  box-shadow: 0 36px 75px #0009, 0 10px 25px #0005, inset 0 0 0 2px #ffffff1a;
+  box-shadow:
+    0 36px 75px #0009,
+    0 10px 25px #0005,
+    inset 0 0 0 2px #ffffff1a;
 }
 .gp-hero-screenshot {
   display: block;
@@ -274,7 +280,9 @@
   border-radius: 10px;
   transform: translateX(-50%);
   background: #080b09;
-  box-shadow: inset 0 1px 2px #000, 0 1px 0 #ffffff24;
+  box-shadow:
+    inset 0 1px 2px #000,
+    0 1px 0 #ffffff24;
 }
 .gp-device-camera::after {
   content: "";

@@ -15,7 +15,10 @@ interface PostContentProps {
 }
 
 function slugifyHeading(text: string): string {
-  return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
 }
 
 function CodeBlock({ code, language }: { code?: string; language?: string }) {
@@ -53,17 +56,29 @@ const components = {
     h1: ({ children }: { children?: React.ReactNode }) => {
       const text = typeof children === "string" ? children : String(children);
       const id = slugifyHeading(text);
-      return <h1 id={id} className="mt-10 mb-4 scroll-mt-24 text-3xl font-bold">{children}</h1>;
+      return (
+        <h1 id={id} className="mt-10 mb-4 scroll-mt-24 text-3xl font-bold">
+          {children}
+        </h1>
+      );
     },
     h2: ({ children }: { children?: React.ReactNode }) => {
       const text = typeof children === "string" ? children : String(children);
       const id = slugifyHeading(text);
-      return <h2 id={id} className="mt-10 mb-3 scroll-mt-24 text-2xl font-bold">{children}</h2>;
+      return (
+        <h2 id={id} className="mt-10 mb-3 scroll-mt-24 text-2xl font-bold">
+          {children}
+        </h2>
+      );
     },
     h3: ({ children }: { children?: React.ReactNode }) => {
       const text = typeof children === "string" ? children : String(children);
       const id = slugifyHeading(text);
-      return <h3 id={id} className="mt-8 mb-2 scroll-mt-24 text-xl font-semibold">{children}</h3>;
+      return (
+        <h3 id={id} className="mt-8 mb-2 scroll-mt-24 text-xl font-semibold">
+          {children}
+        </h3>
+      );
     },
     h4: ({ children }: { children?: React.ReactNode }) => (
       <h4 className="mt-6 mb-2 text-lg font-semibold">{children}</h4>
@@ -72,7 +87,7 @@ const components = {
       <p className="mb-4 leading-relaxed text-[var(--text-secondary)]">{children}</p>
     ),
     blockquote: ({ children }: { children?: React.ReactNode }) => (
-      <blockquote className="border-primary-500 my-6 rounded-r-lg border-l-2 bg-white/[0.02] py-3 pl-4 pr-4 text-[var(--text-secondary)] italic">
+      <blockquote className="border-primary-500 my-6 rounded-r-lg border-l-2 bg-white/[0.02] py-3 pr-4 pl-4 text-[var(--text-secondary)] italic">
         {children}
       </blockquote>
     ),
@@ -97,15 +112,13 @@ const components = {
     strong: ({ children }: { children?: React.ReactNode }) => (
       <strong className="font-semibold text-white">{children}</strong>
     ),
-    em: ({ children }: { children?: React.ReactNode }) => (
-      <em>{children}</em>
-    ),
+    em: ({ children }: { children?: React.ReactNode }) => <em>{children}</em>,
     link: ({ children, value }: { children?: React.ReactNode; value?: { href: string } }) => (
       <a
         href={value?.href}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-primary-400 hover:text-primary-300 underline decoration-primary-400/30 underline-offset-2 transition-colors"
+        className="text-primary-400 hover:text-primary-300 decoration-primary-400/30 underline underline-offset-2 transition-colors"
       >
         {children}
       </a>
@@ -125,12 +138,7 @@ const components = {
       return (
         <figure className="my-6">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={value.url}
-            alt={value.alt || ""}
-            className="w-full rounded-lg"
-            loading="lazy"
-          />
+          <img src={value.url} alt={value.alt || ""} className="w-full rounded-lg" loading="lazy" />
           {value.alt && (
             <figcaption className="mt-2 text-center text-sm text-[var(--text-secondary)]">
               {value.alt}
@@ -139,18 +147,22 @@ const components = {
         </figure>
       );
     },
-    table: ({ value }: { value: { headers?: string[]; alignments?: string[]; rows?: string[][] } }) => (
-      <TableRenderer headers={value.headers} alignments={value.alignments} rows={value.rows} />
-    ),
+    table: ({
+      value,
+    }: {
+      value: { headers?: string[]; alignments?: string[]; rows?: string[][] };
+    }) => <TableRenderer headers={value.headers} alignments={value.alignments} rows={value.rows} />,
     callout: ({ value }: { value: { calloutType?: string; text?: string } }) => (
       <CalloutRenderer calloutType={value.calloutType} text={value.text} />
     ),
     divider: () => <DividerRenderer />,
-    highlight: ({ value }: { value: { text?: string } }) => (
-      <HighlightRenderer text={value.text} />
-    ),
+    highlight: ({ value }: { value: { text?: string } }) => <HighlightRenderer text={value.text} />,
     collapsible: ({ value }: { value: { summary?: string; content?: unknown } }) => (
-      <CollapsibleRenderer summary={value.summary} content={value.content} portableTextComponents={components} />
+      <CollapsibleRenderer
+        summary={value.summary}
+        content={value.content}
+        portableTextComponents={components}
+      />
     ),
   },
 };

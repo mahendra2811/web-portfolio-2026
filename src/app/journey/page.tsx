@@ -10,7 +10,8 @@ export const metadata: Metadata = {
   alternates: { canonical: `${siteUrl}/journey` },
   openGraph: {
     title: "Career Journey — Mahendra Singh Puniya",
-    description: "A timeline of career growth from IIIT Dharwad to professional software development.",
+    description:
+      "A timeline of career growth from IIIT Dharwad to professional software development.",
     url: `${siteUrl}/journey`,
     type: "website",
   },

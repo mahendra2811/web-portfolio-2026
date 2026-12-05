@@ -20,7 +20,8 @@ export const privacyIndex: PrivacyIndexEntry[] = [
     name: "Construction Saathi",
     identifier: "com.pooniya.constructionsaathi",
     identifierLabel: "Android",
-    tagline: "Company, staff and site records, access controls, cloud storage and deletion requests.",
+    tagline:
+      "Company, staff and site records, access controls, cloud storage and deletion requests.",
   },
   {
     slug: "jrh-estates",
@@ -58,8 +59,7 @@ export const privacyIndex: PrivacyIndexEntry[] = [
     name: "callNest",
     identifier: "com.pooniya.callnest",
     identifierLabel: "Android · Sideload + Play Store",
-    tagline:
-      "Call management with local records, optional connected services and backups.",
+    tagline: "Call management with local records, optional connected services and backups.",
   },
   {
     slug: "calcmaster",

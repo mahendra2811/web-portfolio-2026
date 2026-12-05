@@ -13,10 +13,11 @@ export function useScrollFade(): number {
 
   useEffect(() => {
     let ticking = false;
+    let frameId: number | undefined;
 
     const onScroll = () => {
       if (!ticking) {
-        requestAnimationFrame(() => {
+        frameId = requestAnimationFrame(() => {
           handleScroll();
           ticking = false;
         });
@@ -25,9 +26,12 @@ export function useScrollFade(): number {
     };
 
     window.addEventListener("scroll", onScroll, { passive: true });
-    handleScroll();
+    frameId = requestAnimationFrame(handleScroll);
 
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (frameId !== undefined) cancelAnimationFrame(frameId);
+    };
   }, [handleScroll]);
 
   return progress;

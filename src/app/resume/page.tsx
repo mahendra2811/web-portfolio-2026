@@ -4,7 +4,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faDownload,
   faEnvelope,
-  faPhone,
   faLocationDot,
   faGraduationCap,
   faBriefcase,
@@ -194,10 +193,7 @@ export default function ResumePage() {
             ))}
           </div>
           <div className="mt-4">
-            <Link
-              href="/projects"
-              className="text-primary-400 text-sm font-medium hover:underline"
-            >
+            <Link href="/projects" className="text-primary-400 text-sm font-medium hover:underline">
               View all projects &rarr;
             </Link>
           </div>

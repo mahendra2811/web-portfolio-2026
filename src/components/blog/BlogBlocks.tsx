@@ -18,14 +18,21 @@ function parseInlineMarkdown(text: string): ReactNode {
       parts.push(text.slice(last, m.index));
     }
     if (m[2]) {
-      parts.push(<strong key={idx++} className="font-semibold text-white">{m[2]}</strong>);
+      parts.push(
+        <strong key={idx++} className="font-semibold text-white">
+          {m[2]}
+        </strong>,
+      );
     } else if (m[4]) {
       parts.push(<em key={idx++}>{m[4]}</em>);
     } else if (m[6]) {
       parts.push(
-        <code key={idx++} className="rounded bg-white/10 px-1 py-0.5 font-[family-name:var(--font-mono)] text-xs text-[#e6edf3]">
+        <code
+          key={idx++}
+          className="rounded bg-white/10 px-1 py-0.5 font-[family-name:var(--font-mono)] text-xs text-[#e6edf3]"
+        >
           {m[6]}
-        </code>
+        </code>,
       );
     }
     last = m.index + m[0].length;
@@ -60,7 +67,7 @@ export function TableRenderer({ headers, alignments, rows }: TableProps) {
               <th
                 key={i}
                 style={{ textAlign: getAlign(i) }}
-                className="whitespace-nowrap px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-white"
+                className="px-4 py-3 text-left text-xs font-semibold tracking-wider whitespace-nowrap text-white uppercase"
               >
                 {parseInlineMarkdown(h)}
               </th>
@@ -119,7 +126,7 @@ export function CalloutRenderer({ calloutType, text }: CalloutProps) {
         <Icon className="mt-0.5 h-5 w-5 shrink-0" style={{ color: config.color }} />
         <div>
           <p
-            className="mb-1 text-xs font-semibold uppercase tracking-wider"
+            className="mb-1 text-xs font-semibold tracking-wider uppercase"
             style={{ color: config.color }}
           >
             {config.label}
@@ -146,7 +153,7 @@ interface HighlightProps {
 export function HighlightRenderer({ text }: HighlightProps) {
   return (
     <div className="my-6 rounded-lg border border-indigo-500/20 bg-gradient-to-r from-indigo-500/5 to-cyan-500/5 p-5">
-      <p className="text-base font-medium leading-relaxed text-white">{text}</p>
+      <p className="text-base leading-relaxed font-medium text-white">{text}</p>
     </div>
   );
 }
@@ -160,7 +167,11 @@ interface CollapsibleProps {
   portableTextComponents?: any;
 }
 
-export function CollapsibleRenderer({ summary, content, portableTextComponents }: CollapsibleProps) {
+export function CollapsibleRenderer({
+  summary,
+  content,
+  portableTextComponents,
+}: CollapsibleProps) {
   return (
     <details className="group my-6 rounded-lg border border-white/5 bg-white/[0.02]">
       <summary className="cursor-pointer list-none px-4 py-3 text-sm font-semibold text-white transition-colors hover:text-indigo-400 [&::-webkit-details-marker]:hidden">

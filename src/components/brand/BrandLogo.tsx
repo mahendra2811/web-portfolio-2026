@@ -37,12 +37,7 @@ export function BrandLogo({ variant = "navbar", showSubtitle = true, className }
       />
 
       {variant !== "icon" && (
-        <span
-          className={cn(
-            "flex-col leading-none",
-            isNavbar ? "hidden sm:flex" : "flex",
-          )}
-        >
+        <span className={cn("flex-col leading-none", isNavbar ? "hidden sm:flex" : "flex")}>
           <span
             className={cn(
               "font-[family-name:var(--font-display)] font-bold text-white",

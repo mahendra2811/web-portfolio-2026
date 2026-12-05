@@ -13,17 +13,22 @@ export function BackgroundParticles({ count = 5000 }: { count?: number }) {
     const color1 = new THREE.Color("#6366F1");
     const color2 = new THREE.Color("#06B6D4");
     const color3 = new THREE.Color("#8B5CF6");
+    let seed = 42;
+    const random = () => {
+      seed = (seed * 16807) % 2147483647;
+      return (seed - 1) / 2147483646;
+    };
 
     for (let i = 0; i < count; i++) {
-      const theta = Math.random() * Math.PI * 2;
-      const phi = Math.acos(2 * Math.random() - 1);
-      const r = 15 + Math.random() * 25;
+      const theta = random() * Math.PI * 2;
+      const phi = Math.acos(2 * random() - 1);
+      const r = 15 + random() * 25;
 
       pos[i * 3] = r * Math.sin(phi) * Math.cos(theta);
       pos[i * 3 + 1] = r * Math.sin(phi) * Math.sin(theta);
       pos[i * 3 + 2] = r * Math.cos(phi);
 
-      const colorChoice = [color1, color2, color3][Math.floor(Math.random() * 3)];
+      const colorChoice = [color1, color2, color3][Math.floor(random() * 3)];
       col[i * 3] = colorChoice.r;
       col[i * 3 + 1] = colorChoice.g;
       col[i * 3 + 2] = colorChoice.b;

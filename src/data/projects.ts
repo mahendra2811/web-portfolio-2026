@@ -153,7 +153,8 @@ export function getPlayStoreProjects(): Project[] {
     .filter((project): project is Project => Boolean(project?.playStoreUrl));
 }
 
-export const playStoreDeveloperUrl = "https://play.google.com/store/apps/developer?id=Pooniya+Tech+Innovations";
+export const playStoreDeveloperUrl =
+  "https://play.google.com/store/apps/developer?id=Pooniya+Tech+Innovations";
 
 export const projects: Project[] = [
   {
@@ -188,7 +189,8 @@ export const projects: Project[] = [
     priority: 10,
     title: "CallNest — Call-log Lead Pipeline",
     shortDescription: "An Android app that turns inquiry calls into an organised lead pipeline.",
-    longDescription: "CallNest helps small businesses organise inquiry calls into leads with notes, tags, follow-ups and exports. Its companion website provides product information and downloads.",
+    longDescription:
+      "CallNest helps small businesses organise inquiry calls into leads with notes, tags, follow-ups and exports. Its companion website provides product information and downloads.",
     techStack: ["Kotlin", "Jetpack Compose", "Room", "Hilt", "Next.js"],
     category: "App / Android",
     featured: false,
@@ -198,15 +200,22 @@ export const projects: Project[] = [
     privacyUrl: "/privacy/callnest",
     status: "Live",
     year: "2026",
-    highlights: ["Call-log based lead management", "Notes, tags and follow-up workflow", "Excel, CSV and PDF export", "Floating call bubble and post-call popup"],
+    highlights: [
+      "Call-log based lead management",
+      "Notes, tags and follow-up workflow",
+      "Excel, CSV and PDF export",
+      "Floating call bubble and post-call popup",
+    ],
     role: "Solo Developer",
     tags: ["android", "kotlin", "lead-management"],
   },
   {
     id: "construction-saathi",
     title: "Construction Saathi — Site Diary App",
-    shortDescription: "A Hindi and English site diary for construction teams to track attendance, cash, fuel and progress.",
-    longDescription: "Construction Saathi brings daily site records together for Indian construction companies. Teams can record attendance, khata, fuel, materials, progress and vehicle activity, while owners review their sites. Company access is set up by the team using an organisation ID.",
+    shortDescription:
+      "A Hindi and English site diary for construction teams to track attendance, cash, fuel and progress.",
+    longDescription:
+      "Construction Saathi brings daily site records together for Indian construction companies. Teams can record attendance, khata, fuel, materials, progress and vehicle activity, while owners review their sites. Company access is set up by the team using an organisation ID.",
     techStack: ["React Native", "Expo", "TypeScript"],
     category: "App / Android",
     featured: false,
@@ -216,14 +225,21 @@ export const projects: Project[] = [
     privacyUrl: "/privacy/construction-saathi",
     status: "Live",
     year: "2026",
-    highlights: ["Attendance, khata and cash records", "Fuel, materials and vehicle logs", "Daily progress with photos and Excel reports", "Hindi and English with role-based access"],
+    highlights: [
+      "Attendance, khata and cash records",
+      "Fuel, materials and vehicle logs",
+      "Daily progress with photos and Excel reports",
+      "Hindi and English with role-based access",
+    ],
     tags: ["android", "construction", "site-management", "hindi"],
   },
   {
     id: "formula-nest",
     title: "Formula Nest — Offline Study App",
-    shortDescription: "An offline formula and revision app for students, currently available on Google Play.",
-    longDescription: "Formula Nest is an Android study companion built around bundled learning content. Students can browse subjects and formulas, save bookmarks, review material and take tests without an account or backend.",
+    shortDescription:
+      "An offline formula and revision app for students, currently available on Google Play.",
+    longDescription:
+      "Formula Nest is an Android study companion built around bundled learning content. Students can browse subjects and formulas, save bookmarks, review material and take tests without an account or backend.",
     techStack: ["React Native", "Expo Router", "TypeScript", "SQLite", "Zustand"],
     category: "App / Android",
     featured: false,
@@ -232,16 +248,30 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/mahendra2811/app_formulaNest",
     status: "Live",
     year: "2026",
-    highlights: ["Offline bundled learning content", "Formula sheets, bookmarks and revision", "Practice tests and locally saved progress", "Subject, chapter and topic browsing"],
+    highlights: [
+      "Offline bundled learning content",
+      "Formula sheets, bookmarks and revision",
+      "Practice tests and locally saved progress",
+      "Subject, chapter and topic browsing",
+    ],
     privacyUrl: "/privacy/formulanest",
     tags: ["android", "education", "offline", "formulas"],
   },
   {
     id: "gaadipulse",
     title: "GaadiPulse — Vehicle Management App",
-    shortDescription: "A live Google Play app for vehicle records, fuel, expenses, reminders and shared access.",
-    longDescription: "GaadiPulse brings a vehicle garage, fuel and charging records, expenses, reminders, insights, PDF and CSV reports, and per-vehicle Owner/Pilot access together. It is live on Google Play and available for public download.",
-    techStack: ["React Native", "Expo Router", "TypeScript", "Supabase", "PostgreSQL", "TanStack Query"],
+    shortDescription:
+      "A live Google Play app for vehicle records, fuel, expenses, reminders and shared access.",
+    longDescription:
+      "GaadiPulse brings a vehicle garage, fuel and charging records, expenses, reminders, insights, PDF and CSV reports, and per-vehicle Owner/Pilot access together. It is live on Google Play and available for public download.",
+    techStack: [
+      "React Native",
+      "Expo Router",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "TanStack Query",
+    ],
     category: "App / Android",
     featured: false,
     liveUrl: "#",
@@ -249,10 +279,17 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/mahendra2811/gaadiPulse",
     status: "Live",
     year: "2026",
-    highlights: ["Live on Google Play and available to download", "Vehicle garage and fuel/charging records", "Expenses, insights and PDF/CSV reports", "Per-vehicle Owner/Pilot access"],
+    highlights: [
+      "Live on Google Play and available to download",
+      "Vehicle garage and fuel/charging records",
+      "Expenses, insights and PDF/CSV reports",
+      "Per-vehicle Owner/Pilot access",
+    ],
     role: "Product design & development",
-    problem: "Vehicle details, fuel costs and maintenance history often end up scattered across notes and receipts.",
-    solution: "A focused Android app organises vehicle records around each vehicle, with permissions for people who share the work.",
+    problem:
+      "Vehicle details, fuel costs and maintenance history often end up scattered across notes and receipts.",
+    solution:
+      "A focused Android app organises vehicle records around each vehicle, with permissions for people who share the work.",
     outcome: "An integrated app experience for vehicle records, publicly available on Google Play.",
     privacyUrl: "/privacy/gaadipulse",
     tags: ["android", "vehicle-management", "fuel", "supabase"],
@@ -261,7 +298,8 @@ export const projects: Project[] = [
     id: "jrh-estates",
     title: "JRH Estates — Real Estate Website",
     shortDescription: "A mobile-first website for residential plot enquiries in Jodhpur.",
-    longDescription: "A real estate website presenting residential plots in Jodhpur, with responsive layouts, visual property concepts and an enquiry flow that prepares a WhatsApp message. Imagery represents architectural concepts rather than completed infrastructure.",
+    longDescription:
+      "A real estate website presenting residential plots in Jodhpur, with responsive layouts, visual property concepts and an enquiry flow that prepares a WhatsApp message. Imagery represents architectural concepts rather than completed infrastructure.",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
     category: "Web / Real Estate",
     featured: false,
@@ -270,7 +308,12 @@ export const projects: Project[] = [
     privacyUrl: "/privacy/jrh-estates",
     status: "In Development",
     year: "2026",
-    highlights: ["Mobile-first responsive design", "WhatsApp enquiry flow with validation", "Accessible navigation and reduced-motion support", "Locally optimised visual assets"],
+    highlights: [
+      "Mobile-first responsive design",
+      "WhatsApp enquiry flow with validation",
+      "Accessible navigation and reduced-motion support",
+      "Locally optimised visual assets",
+    ],
     tags: ["real-estate", "nextjs", "jodhpur"],
   },
 

@@ -39,9 +39,13 @@ function sortPosts(posts: BlogPost[], sort: SortOption): BlogPost[] {
   const sorted = [...posts];
   switch (sort) {
     case "latest":
-      return sorted.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+      return sorted.sort(
+        (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
+      );
     case "oldest":
-      return sorted.sort((a, b) => new Date(a.publishedAt).getTime() - new Date(b.publishedAt).getTime());
+      return sorted.sort(
+        (a, b) => new Date(a.publishedAt).getTime() - new Date(b.publishedAt).getTime(),
+      );
     case "a-z":
       return sorted.sort((a, b) => a.title.localeCompare(b.title));
     case "z-a":
@@ -53,19 +57,6 @@ function sortPosts(posts: BlogPost[], sort: SortOption): BlogPost[] {
     default:
       return sorted;
   }
-}
-
-function highlightMatch(text: string, query: string): React.ReactNode {
-  if (!query) return text;
-  const idx = text.toLowerCase().indexOf(query.toLowerCase());
-  if (idx === -1) return text;
-  return (
-    <>
-      {text.slice(0, idx)}
-      <mark className="rounded bg-primary-500/20 px-0.5 text-white">{text.slice(idx, idx + query.length)}</mark>
-      {text.slice(idx + query.length)}
-    </>
-  );
 }
 
 // ── Component ────────────────────────────────────────────────────
@@ -106,13 +97,19 @@ export function BlogGrid({ posts, categories, activeCategory }: BlogGridProps) {
     debounceRef.current = setTimeout(() => {
       updateParam("q", searchInput);
     }, 300);
-    return () => { if (debounceRef.current) clearTimeout(debounceRef.current); };
+    return () => {
+      if (debounceRef.current) clearTimeout(debounceRef.current);
+    };
   }, [searchInput, updateParam]);
 
   // Keyboard shortcut: "/" focuses search
   useEffect(() => {
     function handleKeyDown(e: KeyboardEvent) {
-      if (e.key === "/" && document.activeElement?.tagName !== "INPUT" && document.activeElement?.tagName !== "TEXTAREA") {
+      if (
+        e.key === "/" &&
+        document.activeElement?.tagName !== "INPUT" &&
+        document.activeElement?.tagName !== "TEXTAREA"
+      ) {
         e.preventDefault();
         searchInputRef.current?.focus();
       }
@@ -154,7 +151,7 @@ export function BlogGrid({ posts, categories, activeCategory }: BlogGridProps) {
 
   // ── Lazy loading ──────────────────────────────────────────────
   const [visibleCount, setVisibleCount] = useState<number>(INITIAL_LOAD.desktop);
-  const prevCountRef = useRef(visibleCount);
+  const animationStartIndex = Math.max(INITIAL_LOAD[device], visibleCount - LOAD_MORE_BATCH);
   const loadMoreRef = useRef<HTMLDivElement>(null);
 
   // Set correct initial load for device (after hydration)
@@ -178,17 +175,14 @@ export function BlogGrid({ posts, categories, activeCategory }: BlogGridProps) {
     if (!el) return;
 
     const observer = new IntersectionObserver(
-      ([entry]) => { if (entry.isIntersecting) handleLoadMore(); },
+      ([entry]) => {
+        if (entry.isIntersecting) handleLoadMore();
+      },
       { rootMargin: "200px" },
     );
     observer.observe(el);
     return () => observer.disconnect();
   }, [visibleCount, filteredAndSorted.length, handleLoadMore]);
-
-  // Track previous count for animation
-  useEffect(() => {
-    prevCountRef.current = visibleCount;
-  });
 
   const visiblePosts = filteredAndSorted.slice(0, visibleCount);
   const activeCategorySlug = activeCategory || categoryParam;
@@ -212,7 +206,7 @@ export function BlogGrid({ posts, categories, activeCategory }: BlogGridProps) {
             value={searchInput}
             onChange={(e) => setSearchInput(e.target.value)}
             placeholder='Search posts... (press "/" to focus)'
-            className="w-full rounded-lg border border-white/10 bg-white/5 py-2.5 pr-9 pl-9 text-sm text-white placeholder-[var(--text-secondary)] outline-none transition-colors focus:border-primary-500/50 focus:bg-white/[0.07]"
+            className="focus:border-primary-500/50 w-full rounded-lg border border-white/10 bg-white/5 py-2.5 pr-9 pl-9 text-sm text-white placeholder-[var(--text-secondary)] transition-colors outline-none focus:bg-white/[0.07]"
           />
           {searchInput && (
             <button
@@ -345,17 +339,20 @@ export function BlogGrid({ posts, categories, activeCategory }: BlogGridProps) {
       )}
 
       {/* ── Grid ───────────────────────────────────────────────── */}
-      {visiblePosts.length > 0 && (
-        isMobile ? (
+      {visiblePosts.length > 0 &&
+        (isMobile ? (
           <div className="space-y-4">
             {visiblePosts.map((post, i) => (
               <motion.div
                 key={post._id}
-                initial={i >= prevCountRef.current ? { opacity: 0, y: 16 } : false}
+                initial={i >= animationStartIndex ? { opacity: 0, y: 16 } : false}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
                   duration: 0.35,
-                  delay: i >= prevCountRef.current ? Math.min((i - prevCountRef.current) * 0.06, 0.3) : 0,
+                  delay:
+                    i >= animationStartIndex
+                      ? Math.min((i - animationStartIndex) * 0.06, 0.3)
+                      : 0,
                 }}
               >
                 <PostCardCompact post={post} searchQuery={searchQuery} />
@@ -367,37 +364,47 @@ export function BlogGrid({ posts, categories, activeCategory }: BlogGridProps) {
             {visiblePosts.map((post, i) => (
               <motion.div
                 key={post._id}
-                initial={i >= prevCountRef.current ? { opacity: 0, y: 16 } : false}
+                initial={i >= animationStartIndex ? { opacity: 0, y: 16 } : false}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{
                   duration: 0.35,
-                  delay: i >= prevCountRef.current ? Math.min((i - prevCountRef.current) * 0.06, 0.3) : 0,
+                  delay:
+                    i >= animationStartIndex
+                      ? Math.min((i - animationStartIndex) * 0.06, 0.3)
+                      : 0,
                 }}
               >
                 <PostCard post={post} searchQuery={searchQuery} />
               </motion.div>
             ))}
           </div>
-        )
-      )}
+        ))}
 
       {/* ── Load more sentinel / skeleton ──────────────────────── */}
       {visibleCount < filteredAndSorted.length && (
         <div ref={loadMoreRef} className="mt-6">
-          <div className={`grid gap-6 ${isMobile ? "grid-cols-1" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
-            {Array.from({ length: Math.min(3, filteredAndSorted.length - visibleCount) }).map((_, i) => (
-              <div key={i} className="h-72 animate-pulse rounded-xl border border-white/5 bg-white/[0.03]" />
-            ))}
+          <div
+            className={`grid gap-6 ${isMobile ? "grid-cols-1" : "sm:grid-cols-2 lg:grid-cols-3"}`}
+          >
+            {Array.from({ length: Math.min(3, filteredAndSorted.length - visibleCount) }).map(
+              (_, i) => (
+                <div
+                  key={i}
+                  className="h-72 animate-pulse rounded-xl border border-white/5 bg-white/[0.03]"
+                />
+              ),
+            )}
           </div>
         </div>
       )}
 
       {/* ── All loaded ─────────────────────────────────────────── */}
-      {visibleCount >= filteredAndSorted.length && filteredAndSorted.length > INITIAL_LOAD[device] && (
-        <p className="mt-8 text-center text-xs text-[var(--text-secondary)]">
-          All {filteredAndSorted.length} posts loaded
-        </p>
-      )}
+      {visibleCount >= filteredAndSorted.length &&
+        filteredAndSorted.length > INITIAL_LOAD[device] && (
+          <p className="mt-8 text-center text-xs text-[var(--text-secondary)]">
+            All {filteredAndSorted.length} posts loaded
+          </p>
+        )}
     </div>
   );
 }

@@ -10,7 +10,15 @@ const STORAGE_KEY = "mp-loader-shown-v1";
 const PARTICLE_COUNT = 16;
 const COLORS = ["#3B82F6", "#8B5CF6", "#F8FAFC"];
 
-type Phase = "idle" | "particles" | "connect" | "architecture" | "monogram" | "reveal" | "fadeout" | "done";
+type Phase =
+  | "idle"
+  | "particles"
+  | "connect"
+  | "architecture"
+  | "monogram"
+  | "reveal"
+  | "fadeout"
+  | "done";
 
 // hub-and-spoke node layout for the "architecture flow" stage
 const NODES = [
@@ -23,8 +31,18 @@ const NODES = [
   { x: 0, y: 0 },
 ];
 const EDGES: [number, number][] = [
-  [6, 0], [6, 1], [6, 2], [6, 3], [6, 4], [6, 5],
-  [0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 0],
+  [6, 0],
+  [6, 1],
+  [6, 2],
+  [6, 3],
+  [6, 4],
+  [6, 5],
+  [0, 1],
+  [1, 2],
+  [2, 3],
+  [3, 4],
+  [4, 5],
+  [5, 0],
 ];
 
 type Particle = { id: number; x: number; y: number; delay: number; color: string; size: number };
@@ -56,8 +74,10 @@ export function PortfolioLoader() {
     if (sessionStorage.getItem(STORAGE_KEY)) return;
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    setReducedMotion(reduced);
-    setParticles(generateParticles());
+    const initTimer = setTimeout(() => {
+      setReducedMotion(reduced);
+      setParticles(generateParticles());
+    }, 0);
 
     const finish = () => {
       sessionStorage.setItem(STORAGE_KEY, "1");
@@ -82,7 +102,10 @@ export function PortfolioLoader() {
           setTimeout(finish, 3300),
         ];
 
-    return () => timers.forEach(clearTimeout);
+    return () => {
+      clearTimeout(initTimer);
+      timers.forEach(clearTimeout);
+    };
   }, []);
 
   if (phase === "idle" || phase === "done") return null;
@@ -105,9 +128,7 @@ export function PortfolioLoader() {
           className="absolute h-72 w-72 rounded-full blur-3xl"
           style={{ background: "radial-gradient(circle, rgba(59,130,246,0.28), transparent 70%)" }}
           animate={
-            reducedMotion
-              ? { opacity: 0.6 }
-              : { scale: [0.8, 1.15, 0.8], opacity: [0.5, 0.9, 0.5] }
+            reducedMotion ? { opacity: 0.6 } : { scale: [0.8, 1.15, 0.8], opacity: [0.5, 0.9, 0.5] }
           }
           transition={{ duration: 3, repeat: reducedMotion ? 0 : Infinity, ease: "easeInOut" }}
         />
@@ -127,7 +148,11 @@ export function PortfolioLoader() {
                     opacity: 1,
                     scale: 1,
                   }}
-                  transition={{ duration: phase === "connect" ? 0.75 : 0.5, delay: p.delay, ease: "easeInOut" }}
+                  transition={{
+                    duration: phase === "connect" ? 0.75 : 0.5,
+                    delay: p.delay,
+                    ease: "easeInOut",
+                  }}
                 />
               ))}
             </motion.div>

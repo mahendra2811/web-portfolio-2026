@@ -20,7 +20,7 @@ export function CursorGlow() {
 
     window.addEventListener("mousemove", handleMove);
     return () => window.removeEventListener("mousemove", handleMove);
-  }, []);
+  }, [isHome]);
 
   if (!isHome) return null;
 
