@@ -41,7 +41,7 @@
 | **LeetCode** | https://leetcode.com/u/mahendra92 (handle: `mahendra92`) |
 | **GeeksforGeeks** | https://www.geeksforgeeks.org/user/mr_hatke (handle: `mr_hatke`) |
 | **Resume (default)** | `/resume/mahendra_resume_fsd.pdf` (full-stack) |
-| **Profile photos** | `/images/profile-portrait.png` (formal), `/images/profile.jpg` (casual), `/images/profile-working.png` (working) |
+| **Profile photos** | `/images/profile-portrait.webp` (formal), `/images/profile.jpg` (casual), `/images/profile-working.webp` (working) |
 
 ---
 

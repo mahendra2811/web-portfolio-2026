@@ -45,7 +45,7 @@ Use ONLY provided screenshots. Output: 800×500px.
 ```ts
 callnest: {
   thumbnail: "/projects/callnest/web-0-callnest.png",
-  banner: "/projects/callnest/banner-callnest.png",
+  banner: "/projects/callnest/banner-callnest.webp",
   gallery: [
     "/projects/callnest/web-0-callnest.png",
     "/projects/callnest/web-1-callnest.png",

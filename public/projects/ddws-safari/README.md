@@ -43,19 +43,19 @@ Use ONLY provided screenshots. Output: 800×500px.
 ## Wire-in (project-images.ts)
 ```ts
 "ddws-safari": {
-  thumbnail: "/projects/ddws-safari/web-1-ddws.png",
-  banner: "/projects/ddws-safari/web-1-ddws.png",
+  thumbnail: "/projects/ddws-safari/web-1-ddws.webp",
+  banner: "/projects/ddws-safari/web-1-ddws.webp",
   gallery: [
-    "/projects/ddws-safari/web-1-ddws.png",
-    "/projects/ddws-safari/web-2-ddws.png",
-    "/projects/ddws-safari/web-3-ddws.png",
-    "/projects/ddws-safari/web-4-ddws.png",
-    "/projects/ddws-safari/web-5-ddws.png",
-    "/projects/ddws-safari/web-6-ddws.png",
+    "/projects/ddws-safari/web-1-ddws.webp",
+    "/projects/ddws-safari/web-2-ddws.webp",
+    "/projects/ddws-safari/web-3-ddws.webp",
+    "/projects/ddws-safari/web-4-ddws.webp",
+    "/projects/ddws-safari/web-5-ddws.webp",
+    "/projects/ddws-safari/web-6-ddws.webp",
     "/projects/ddws-safari/web-7-ddws.png",
     "/projects/ddws-safari/web-8-ddws.png",
     "/projects/ddws-safari/web-9-ddws.png",
-    "/projects/ddws-safari/web-10-ddws.png",
+    "/projects/ddws-safari/web-10-ddws.webp",
   ],
 },
 ```

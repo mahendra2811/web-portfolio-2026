@@ -67,7 +67,7 @@ care41: {
     "/projects/care41/care41-web-1.png",
     "/projects/care41/care41-web-2.png",
     "/projects/care41/care41-web-3.png",
-    "/projects/care41/care41-web-4.png",
+    "/projects/care41/care41-web-4.webp",
   ],
 },
 ```

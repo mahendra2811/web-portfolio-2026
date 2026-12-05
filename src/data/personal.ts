@@ -19,9 +19,9 @@ export const personalInfo = {
   geeksforgeeks: "https://www.geeksforgeeks.org/user/mr_hatke",
   portfolio: "https://pooniya.com/",
   resumeUrl: "/resume/mahendra_resume_fsd.pdf",
-  profilePhoto: "/images/profile-portrait.png",
+  profilePhoto: "/images/profile-portrait.webp",
   profilePhotoCasual: "/images/profile.jpg",
-  profilePhotoWorking: "/images/profile-working.png",
+  profilePhotoWorking: "/images/profile-working.webp",
   bio: {
     short:
       "Software Developer with around 2 years of production experience architecting scalable end-to-end web applications. Delivered multi-merchant e-commerce platforms, a healthcare booking platform, and — independently — a bilingual wholesale storefront and a Hindi-first multi-tenant construction-ops portal.",

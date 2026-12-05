@@ -62,14 +62,14 @@ Output: 800×500px.
 ## Wire-in (project-images.ts)
 ```ts
 aqualogica: {
-  thumbnail: "/projects/aqualogica/aqua-web-1.png",
-  banner: "/projects/aqualogica/aqua-web-1.png",
+  thumbnail: "/projects/aqualogica/aqua-web-1.webp",
+  banner: "/projects/aqualogica/aqua-web-1.webp",
   gallery: [
-    "/projects/aqualogica/aqua-web-1.png",
-    "/projects/aqualogica/aqua-web-2.png",
-    "/projects/aqualogica/aqua-web-3.png",
-    "/projects/aqualogica/aqua-web-4.png",
-    "/projects/aqualogica/aqua-web-5.png",
+    "/projects/aqualogica/aqua-web-1.webp",
+    "/projects/aqualogica/aqua-web-2.webp",
+    "/projects/aqualogica/aqua-web-3.webp",
+    "/projects/aqualogica/aqua-web-4.webp",
+    "/projects/aqualogica/aqua-web-5.webp",
     "/projects/aqualogica/aqua-web-6.png",
   ],
 },

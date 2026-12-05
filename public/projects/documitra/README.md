@@ -66,8 +66,8 @@ documitra: {
   gallery: [
     "/projects/documitra/web-1-documitra.png",
     "/projects/documitra/web-2-documitra.png",
-    "/projects/documitra/web-3-documitra.png",
-    "/projects/documitra/web-4-documitra.png",
+    "/projects/documitra/web-3-documitra.webp",
+    "/projects/documitra/web-4-documitra.webp",
     "/projects/documitra/web-5-documitra.png",
   ],
 },

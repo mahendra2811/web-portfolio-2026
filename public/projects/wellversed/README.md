@@ -60,12 +60,12 @@ Use ONLY provided screenshots. Output: 800×500px.
 ## Wire-in (project-images.ts)
 ```ts
 wellversed: {
-  thumbnail: "/projects/wellversed/wellversed-web-1.png",
-  banner: "/projects/wellversed/wellversed-web-1.png",
+  thumbnail: "/projects/wellversed/wellversed-web-1.webp",
+  banner: "/projects/wellversed/wellversed-web-1.webp",
   gallery: [
-    "/projects/wellversed/wellversed-web-1.png",
+    "/projects/wellversed/wellversed-web-1.webp",
     "/projects/wellversed/wellversed-web-2.png",
-    "/projects/wellversed/wellversed-web-3.png",
+    "/projects/wellversed/wellversed-web-3.webp",
     "/projects/wellversed/wellversed-web-4.png",
     "/projects/wellversed/wellversed-web-5.png",
     "/projects/wellversed/wellversed-web-6.png",

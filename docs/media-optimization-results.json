@@ -1,0 +1,662 @@
+[
+  {
+    "rel": "brand/email-brand-mark.png",
+    "status": "converted",
+    "width": 1600,
+    "height": 900,
+    "before": 839289,
+    "after": 44784,
+    "savings": 794505,
+    "output": "brand/email-brand-mark.webp"
+  },
+  {
+    "rel": "brand/loader-storyboard.png",
+    "status": "converted",
+    "width": 1672,
+    "height": 941,
+    "before": 1176776,
+    "after": 76732,
+    "savings": 1100044,
+    "output": "brand/loader-storyboard.webp"
+  },
+  {
+    "rel": "images/profile-portrait.png",
+    "status": "converted",
+    "width": 1254,
+    "height": 1254,
+    "before": 1848994,
+    "after": 77132,
+    "savings": 1771862,
+    "output": "images/profile-portrait.webp"
+  },
+  {
+    "rel": "images/profile-working.png",
+    "status": "converted",
+    "width": 1086,
+    "height": 1448,
+    "before": 2731202,
+    "after": 71466,
+    "savings": 2659736,
+    "output": "images/profile-working.webp"
+  },
+  {
+    "rel": "projects/ammedi-havan/fab-desktop-open.png",
+    "status": "converted",
+    "width": 1280,
+    "height": 800,
+    "before": 867289,
+    "after": 107660,
+    "savings": 759629,
+    "output": "projects/ammedi-havan/fab-desktop-open.webp"
+  },
+  {
+    "rel": "projects/ammedi-havan/hero-desktop.png",
+    "status": "converted",
+    "width": 1280,
+    "height": 800,
+    "before": 959493,
+    "after": 116700,
+    "savings": 842793,
+    "output": "projects/ammedi-havan/hero-desktop.webp"
+  },
+  {
+    "rel": "projects/aqualogica/aqua-banner.png",
+    "status": "converted",
+    "width": 1264,
+    "height": 848,
+    "before": 1547392,
+    "after": 104274,
+    "savings": 1443118,
+    "output": "projects/aqualogica/aqua-banner.webp"
+  },
+  {
+    "rel": "projects/aqualogica/aqua-web-1.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1214872,
+    "after": 174812,
+    "savings": 1040060,
+    "output": "projects/aqualogica/aqua-web-1.webp"
+  },
+  {
+    "rel": "projects/aqualogica/aqua-web-2.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 761776,
+    "after": 165274,
+    "savings": 596502,
+    "output": "projects/aqualogica/aqua-web-2.webp"
+  },
+  {
+    "rel": "projects/aqualogica/aqua-web-3.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 661018,
+    "after": 139762,
+    "savings": 521256,
+    "output": "projects/aqualogica/aqua-web-3.webp"
+  },
+  {
+    "rel": "projects/aqualogica/aqua-web-4.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1253437,
+    "after": 182292,
+    "savings": 1071145,
+    "output": "projects/aqualogica/aqua-web-4.webp"
+  },
+  {
+    "rel": "projects/aqualogica/aqua-web-5.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 674294,
+    "after": 161902,
+    "savings": 512392,
+    "output": "projects/aqualogica/aqua-web-5.webp"
+  },
+  {
+    "rel": "projects/bmi-calculator/mobile-1-bmiCalculator.jpg",
+    "status": "converted",
+    "width": 1080,
+    "height": 2400,
+    "before": 563230,
+    "after": 74104,
+    "savings": 489126,
+    "output": "projects/bmi-calculator/mobile-1-bmiCalculator.webp"
+  },
+  {
+    "rel": "projects/bmi-calculator/mobile-2-bmiCalculator.jpg",
+    "status": "converted",
+    "width": 1080,
+    "height": 2400,
+    "before": 590005,
+    "after": 77566,
+    "savings": 512439,
+    "output": "projects/bmi-calculator/mobile-2-bmiCalculator.webp"
+  },
+  {
+    "rel": "projects/callnest/banner-callnest.png",
+    "status": "converted",
+    "width": 1424,
+    "height": 752,
+    "before": 1302536,
+    "after": 65794,
+    "savings": 1236742,
+    "output": "projects/callnest/banner-callnest.webp"
+  },
+  {
+    "rel": "projects/care41/care41-banner.png",
+    "status": "converted",
+    "width": 1200,
+    "height": 800,
+    "before": 922031,
+    "after": 68742,
+    "savings": 853289,
+    "output": "projects/care41/care41-banner.webp"
+  },
+  {
+    "rel": "projects/care41/care41-web-4.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 686870,
+    "after": 142192,
+    "savings": 544678,
+    "output": "projects/care41/care41-web-4.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/ddws-banner-1200x800.png",
+    "status": "converted",
+    "width": 1200,
+    "height": 800,
+    "before": 1066361,
+    "after": 65000,
+    "savings": 1001361,
+    "output": "projects/ddws-safari/ddws-banner-1200x800.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/web-1-ddws.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1605521,
+    "after": 145746,
+    "savings": 1459775,
+    "output": "projects/ddws-safari/web-1-ddws.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/web-10-ddws.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 596754,
+    "after": 80506,
+    "savings": 516248,
+    "output": "projects/ddws-safari/web-10-ddws.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/web-2-ddws.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1017590,
+    "after": 165212,
+    "savings": 852378,
+    "output": "projects/ddws-safari/web-2-ddws.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/web-3-ddws.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 878523,
+    "after": 176584,
+    "savings": 701939,
+    "output": "projects/ddws-safari/web-3-ddws.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/web-4-ddws.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1670622,
+    "after": 133806,
+    "savings": 1536816,
+    "output": "projects/ddws-safari/web-4-ddws.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/web-5-ddws.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 808409,
+    "after": 141880,
+    "savings": 666529,
+    "output": "projects/ddws-safari/web-5-ddws.webp"
+  },
+  {
+    "rel": "projects/ddws-safari/web-6-ddws.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 595668,
+    "after": 132806,
+    "savings": 462862,
+    "output": "projects/ddws-safari/web-6-ddws.webp"
+  },
+  {
+    "rel": "projects/dnp/web-1-radhe.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 2281527,
+    "after": 304582,
+    "savings": 1976945,
+    "output": "projects/dnp/web-1-radhe.webp"
+  },
+  {
+    "rel": "projects/dnp/web-2-radhe.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 629892,
+    "after": 115430,
+    "savings": 514462,
+    "output": "projects/dnp/web-2-radhe.webp"
+  },
+  {
+    "rel": "projects/dnp/web-3-radhe.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1379633,
+    "after": 183488,
+    "savings": 1196145,
+    "output": "projects/dnp/web-3-radhe.webp"
+  },
+  {
+    "rel": "projects/dnp/web-4-radhe.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1931809,
+    "after": 159610,
+    "savings": 1772199,
+    "output": "projects/dnp/web-4-radhe.webp"
+  },
+  {
+    "rel": "projects/documitra/banner-documitra.png",
+    "status": "converted",
+    "width": 1264,
+    "height": 848,
+    "before": 1283016,
+    "after": 85840,
+    "savings": 1197176,
+    "output": "projects/documitra/banner-documitra.webp"
+  },
+  {
+    "rel": "projects/documitra/web-3-documitra.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1015583,
+    "after": 177136,
+    "savings": 838447,
+    "output": "projects/documitra/web-3-documitra.webp"
+  },
+  {
+    "rel": "projects/documitra/web-4-documitra.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 565461,
+    "after": 113766,
+    "savings": 451695,
+    "output": "projects/documitra/web-4-documitra.webp"
+  },
+  {
+    "rel": "projects/formula-nest/logo.png",
+    "status": "converted",
+    "width": 1254,
+    "height": 1254,
+    "before": 2097894,
+    "after": 237084,
+    "savings": 1860810,
+    "output": "projects/formula-nest/logo.webp"
+  },
+  {
+    "rel": "projects/formula-nest/showcase.png",
+    "status": "converted",
+    "width": 1152,
+    "height": 1366,
+    "before": 1617511,
+    "after": 197586,
+    "savings": 1419925,
+    "output": "projects/formula-nest/showcase.webp"
+  },
+  {
+    "rel": "projects/gaadipulse/logo.png",
+    "status": "converted",
+    "width": 2400,
+    "height": 650,
+    "before": 605708,
+    "after": 257884,
+    "savings": 347824,
+    "output": "projects/gaadipulse/logo.webp"
+  },
+  {
+    "rel": "projects/gaadipulse/screenshot/Screenshot_1795781654.png",
+    "status": "converted",
+    "width": 1080,
+    "height": 2424,
+    "before": 986150,
+    "after": 140540,
+    "savings": 845610,
+    "output": "projects/gaadipulse/screenshot/Screenshot_1795781654.webp"
+  },
+  {
+    "rel": "projects/gaadipulse/screenshot/Screenshot_1795781661.png",
+    "status": "converted",
+    "width": 1080,
+    "height": 2424,
+    "before": 792383,
+    "after": 107550,
+    "savings": 684833,
+    "output": "projects/gaadipulse/screenshot/Screenshot_1795781661.webp"
+  },
+  {
+    "rel": "projects/gaadipulse/screenshot/Screenshot_1795781763.png",
+    "status": "converted",
+    "width": 1080,
+    "height": 2424,
+    "before": 776901,
+    "after": 58538,
+    "savings": 718363,
+    "output": "projects/gaadipulse/screenshot/Screenshot_1795781763.webp"
+  },
+  {
+    "rel": "projects/gaadipulse/screenshot/Screenshot_1795781794.png",
+    "status": "converted",
+    "width": 1080,
+    "height": 2424,
+    "before": 576738,
+    "after": 129104,
+    "savings": 447634,
+    "output": "projects/gaadipulse/screenshot/Screenshot_1795781794.webp"
+  },
+  {
+    "rel": "projects/gaadipulse/screenshot/Screenshot_1795783182.png",
+    "status": "converted",
+    "width": 1080,
+    "height": 2424,
+    "before": 570291,
+    "after": 129614,
+    "savings": 440677,
+    "output": "projects/gaadipulse/screenshot/Screenshot_1795783182.webp"
+  },
+  {
+    "rel": "projects/gaadipulse/screenshot/Screenshot_1795783410.png",
+    "status": "converted",
+    "width": 1080,
+    "height": 2424,
+    "before": 569809,
+    "after": 129432,
+    "savings": 440377,
+    "output": "projects/gaadipulse/screenshot/Screenshot_1795783410.webp"
+  },
+  {
+    "rel": "projects/hindu-calender/play-5.png",
+    "status": "converted",
+    "width": 1052,
+    "height": 592,
+    "before": 837630,
+    "after": 143910,
+    "savings": 693720,
+    "output": "projects/hindu-calender/play-5.webp"
+  },
+  {
+    "rel": "projects/hindu-calender/play-6.png",
+    "status": "converted",
+    "width": 1052,
+    "height": 592,
+    "before": 855657,
+    "after": 145234,
+    "savings": 710423,
+    "output": "projects/hindu-calender/play-6.webp"
+  },
+  {
+    "rel": "projects/invoiceforge/banner-invoiceforge.png",
+    "status": "converted",
+    "width": 1408,
+    "height": 768,
+    "before": 1228906,
+    "after": 76880,
+    "savings": 1152026,
+    "output": "projects/invoiceforge/banner-invoiceforge.webp"
+  },
+  {
+    "rel": "projects/invoiceforge/thumbnil-invoiceForge.png",
+    "status": "converted",
+    "width": 1408,
+    "height": 768,
+    "before": 1233939,
+    "after": 48502,
+    "savings": 1185437,
+    "output": "projects/invoiceforge/thumbnil-invoiceForge.webp"
+  },
+  {
+    "rel": "projects/plixkids/banner-plixkids.png",
+    "status": "converted",
+    "width": 1264,
+    "height": 848,
+    "before": 1507401,
+    "after": 105174,
+    "savings": 1402227,
+    "output": "projects/plixkids/banner-plixkids.webp"
+  },
+  {
+    "rel": "projects/plixkids/plixkids-web-1.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 784975,
+    "after": 134386,
+    "savings": 650589,
+    "output": "projects/plixkids/plixkids-web-1.webp"
+  },
+  {
+    "rel": "projects/plixkids/plixkids-web-2.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 929036,
+    "after": 205032,
+    "savings": 724004,
+    "output": "projects/plixkids/plixkids-web-2.webp"
+  },
+  {
+    "rel": "projects/plixkids/plixkids-web-3.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1188487,
+    "after": 205866,
+    "savings": 982621,
+    "output": "projects/plixkids/plixkids-web-3.webp"
+  },
+  {
+    "rel": "projects/plixkids/plixkids-web-4.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 687114,
+    "after": 161610,
+    "savings": 525504,
+    "output": "projects/plixkids/plixkids-web-4.webp"
+  },
+  {
+    "rel": "projects/plixkids/plixkids-web-5.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 720077,
+    "after": 141176,
+    "savings": 578901,
+    "output": "projects/plixkids/plixkids-web-5.webp"
+  },
+  {
+    "rel": "projects/plixkids/plixkids-web-6.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1104106,
+    "after": 185102,
+    "savings": 919004,
+    "output": "projects/plixkids/plixkids-web-6.webp"
+  },
+  {
+    "rel": "projects/plixkids/plixkids-web-7.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1223676,
+    "after": 170000,
+    "savings": 1053676,
+    "output": "projects/plixkids/plixkids-web-7.webp"
+  },
+  {
+    "rel": "projects/tdp/tdp-0.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1442804,
+    "after": 137314,
+    "savings": 1305490,
+    "output": "projects/tdp/tdp-0.webp"
+  },
+  {
+    "rel": "projects/tdp/tdp-1.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1129276,
+    "after": 136774,
+    "savings": 992502,
+    "output": "projects/tdp/tdp-1.webp"
+  },
+  {
+    "rel": "projects/tdp/tdp-3.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1830661,
+    "after": 331406,
+    "savings": 1499255,
+    "output": "projects/tdp/tdp-3.webp"
+  },
+  {
+    "rel": "projects/tdp/tdp-4.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 1012706,
+    "after": 172150,
+    "savings": 840556,
+    "output": "projects/tdp/tdp-4.webp"
+  },
+  {
+    "rel": "projects/tdp/tdp-banner.png",
+    "status": "converted",
+    "width": 2528,
+    "height": 1696,
+    "before": 6343882,
+    "after": 336696,
+    "savings": 6007186,
+    "output": "projects/tdp/tdp-banner.webp"
+  },
+  {
+    "rel": "projects/techbuilder/tablet-01.png",
+    "status": "converted",
+    "width": 2560,
+    "height": 1440,
+    "before": 650189,
+    "after": 197910,
+    "savings": 452279,
+    "output": "projects/techbuilder/tablet-01.webp"
+  },
+  {
+    "rel": "projects/techbuilder/tablet-03.png",
+    "status": "converted",
+    "width": 2560,
+    "height": 1440,
+    "before": 563906,
+    "after": 179292,
+    "savings": 384614,
+    "output": "projects/techbuilder/tablet-03.webp"
+  },
+  {
+    "rel": "projects/techbuilder/tablet-05.png",
+    "status": "converted",
+    "width": 2560,
+    "height": 1440,
+    "before": 550760,
+    "after": 176418,
+    "savings": 374342,
+    "output": "projects/techbuilder/tablet-05.webp"
+  },
+  {
+    "rel": "projects/todo-master-ai/todo-banner.png",
+    "status": "converted",
+    "width": 1264,
+    "height": 848,
+    "before": 1135440,
+    "after": 59180,
+    "savings": 1076260,
+    "output": "projects/todo-master-ai/todo-banner.webp"
+  },
+  {
+    "rel": "projects/wellversed/banner.png",
+    "status": "converted",
+    "width": 1264,
+    "height": 848,
+    "before": 1381082,
+    "after": 104358,
+    "savings": 1276724,
+    "output": "projects/wellversed/banner.webp"
+  },
+  {
+    "rel": "projects/wellversed/thumbnil.png",
+    "status": "converted",
+    "width": 1312,
+    "height": 816,
+    "before": 1316085,
+    "after": 88232,
+    "savings": 1227853,
+    "output": "projects/wellversed/thumbnil.webp"
+  },
+  {
+    "rel": "projects/wellversed/wellversed-web-1.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 855617,
+    "after": 143734,
+    "savings": 711883,
+    "output": "projects/wellversed/wellversed-web-1.webp"
+  },
+  {
+    "rel": "projects/wellversed/wellversed-web-3.png",
+    "status": "converted",
+    "width": 1920,
+    "height": 1080,
+    "before": 643933,
+    "after": 141294,
+    "savings": 502639,
+    "output": "projects/wellversed/wellversed-web-3.webp"
+  }
+]

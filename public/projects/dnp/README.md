@@ -43,13 +43,13 @@ Use ONLY provided screenshots. Output: 800×500px.
 ## Wire-in (project-images.ts)
 ```ts
 dnp: {
-  thumbnail: "/projects/dnp/web-1-radhe.png",
-  banner: "/projects/dnp/web-1-radhe.png",
+  thumbnail: "/projects/dnp/web-1-radhe.webp",
+  banner: "/projects/dnp/web-1-radhe.webp",
   gallery: [
-    "/projects/dnp/web-1-radhe.png",
-    "/projects/dnp/web-2-radhe.png",
-    "/projects/dnp/web-3-radhe.png",
-    "/projects/dnp/web-4-radhe.png",
+    "/projects/dnp/web-1-radhe.webp",
+    "/projects/dnp/web-2-radhe.webp",
+    "/projects/dnp/web-3-radhe.webp",
+    "/projects/dnp/web-4-radhe.webp",
   ],
 },
 ```

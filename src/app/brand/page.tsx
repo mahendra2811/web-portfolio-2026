@@ -47,13 +47,13 @@ const ASSETS: AssetCardProps[] = [
   { label: "Square Link Preview", src: "/brand/link-preview-square.jpg", alt: "Square social link preview" },
   {
     label: "Loader Storyboard (reference only)",
-    src: "/brand/loader-storyboard.png",
+    src: "/brand/loader-storyboard.webp",
     alt: "Particle-to-monogram brand reveal storyboard",
     aspect: "aspect-[1672/941]",
   },
   {
     label: "Email / Recruiter Brand Mark",
-    src: "/brand/email-brand-mark.png",
+    src: "/brand/email-brand-mark.webp",
     alt: "Email signature brand mark",
     dark: false,
     aspect: "aspect-[16/9]",

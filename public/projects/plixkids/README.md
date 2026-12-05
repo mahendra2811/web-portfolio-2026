@@ -60,16 +60,16 @@ Use ONLY provided screenshots. Output: 800×500px.
 ## Wire-in (project-images.ts)
 ```ts
 plixkids: {
-  thumbnail: "/projects/plixkids/plixkids-web-1.png",
-  banner: "/projects/plixkids/plixkids-web-1.png",
+  thumbnail: "/projects/plixkids/plixkids-web-1.webp",
+  banner: "/projects/plixkids/plixkids-web-1.webp",
   gallery: [
-    "/projects/plixkids/plixkids-web-1.png",
-    "/projects/plixkids/plixkids-web-2.png",
-    "/projects/plixkids/plixkids-web-3.png",
-    "/projects/plixkids/plixkids-web-4.png",
-    "/projects/plixkids/plixkids-web-5.png",
-    "/projects/plixkids/plixkids-web-6.png",
-    "/projects/plixkids/plixkids-web-7.png",
+    "/projects/plixkids/plixkids-web-1.webp",
+    "/projects/plixkids/plixkids-web-2.webp",
+    "/projects/plixkids/plixkids-web-3.webp",
+    "/projects/plixkids/plixkids-web-4.webp",
+    "/projects/plixkids/plixkids-web-5.webp",
+    "/projects/plixkids/plixkids-web-6.webp",
+    "/projects/plixkids/plixkids-web-7.webp",
   ],
 },
 ```

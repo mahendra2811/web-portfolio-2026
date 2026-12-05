@@ -43,11 +43,11 @@ Use ONLY provided screenshots. Output: 800×500px.
 ## Wire-in (project-images.ts)
 ```ts
 "bmi-calculator": {
-  thumbnail: "/projects/bmi-calculator/mobile-1-bmiCalculator.jpg",
-  banner: "/projects/bmi-calculator/mobile-1-bmiCalculator.jpg",
+  thumbnail: "/projects/bmi-calculator/mobile-1-bmiCalculator.webp",
+  banner: "/projects/bmi-calculator/mobile-1-bmiCalculator.webp",
   gallery: [
-    "/projects/bmi-calculator/mobile-1-bmiCalculator.jpg",
-    "/projects/bmi-calculator/mobile-2-bmiCalculator.jpg",
+    "/projects/bmi-calculator/mobile-1-bmiCalculator.webp",
+    "/projects/bmi-calculator/mobile-2-bmiCalculator.webp",
     "/projects/bmi-calculator/mobile-3-bmiCalculator.jpg",
     "/projects/bmi-calculator/mobile-4-bmiCalculator.jpg",
   ],

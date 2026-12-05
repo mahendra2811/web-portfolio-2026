@@ -9,11 +9,11 @@ Status: ⚠️ Images exist but NOT wired into project-images.ts yet
 
 ```ts
 invoiceforge: {
-  thumbnail: "/projects/invoiceforge/thumbnil-invoiceForge.png",
-  banner: "/projects/invoiceforge/banner-invoiceforge.png",
+  thumbnail: "/projects/invoiceforge/thumbnil-invoiceForge.webp",
+  banner: "/projects/invoiceforge/banner-invoiceforge.webp",
   gallery: [
-    "/projects/invoiceforge/banner-invoiceforge.png",
-    "/projects/invoiceforge/thumbnil-invoiceForge.png",
+    "/projects/invoiceforge/banner-invoiceforge.webp",
+    "/projects/invoiceforge/thumbnil-invoiceForge.webp",
     // drop more screenshots here: invoice form, PDF preview, UPI QR, mobile PWA
   ],
 },
